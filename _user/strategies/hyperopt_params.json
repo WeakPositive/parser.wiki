@@ -176,7 +176,7 @@
       "following": 0,
       "html_url": "https://github.com/Chetabahana",
       "created_at": "2018-02-13T10:37:18Z",
-      "updated_at": "2025-05-15T11:44:09Z",
+      "updated_at": "2025-06-15T11:38:33Z",
       "archived_at": null,
       "type": "Organization",
       "total_private_repos": 0,
@@ -327,6 +327,15 @@
       "deploy_keys_enabled_for_repositories": false,
       "members_can_create_public_pages": true,
       "members_can_create_private_pages": true,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "eQ19",
       "plan": {
         "name": "free",
         "space": 976562499,
@@ -941,7 +950,7 @@
       "following": 0,
       "html_url": "https://github.com/MappingSystem",
       "created_at": "2018-02-13T10:49:15Z",
-      "updated_at": "2025-05-15T11:44:10Z",
+      "updated_at": "2025-06-15T11:38:33Z",
       "archived_at": null,
       "type": "Organization",
       "total_private_repos": 15,
@@ -1653,127 +1662,7 @@
         },
         {
           "name": "syntax",
-          "spin": "148 red_4"
-        },
-        {
-          "name": "grammar",
-          "spin": "149 yellow_5"
-        }
-      ],
-      "key2": [
-        {
-          "name": "openoffice",
-          "spin": "150 yellow_0"
-        },
-        {
-          "name": "mtkimg",
-          "spin": "151 green_1"
-        },
-        {
-          "name": "ace",
-          "spin": "152 green_2"
-        },
-        {
-          "name": "buildozer",
-          "spin": "153 green_3"
-        },
-        {
-          "name": "firadisk",
-          "spin": "154 green_4"
-        },
-        {
-          "name": "underscore",
-          "spin": "155 green_5"
-        }
-      ]
-    },
-    {
-      "login": "ZeroWeak",
-      "id": 18101900,
-      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE4MTAxOTAw",
-      "url": "https://api.github.com/orgs/ZeroWeak",
-      "repos_url": "https://api.github.com/orgs/ZeroWeak/repos",
-      "events_url": "https://api.github.com/orgs/ZeroWeak/events",
-      "hooks_url": "https://api.github.com/orgs/ZeroWeak/hooks",
-      "issues_url": "https://api.github.com/orgs/ZeroWeak/issues",
-      "members_url": "https://api.github.com/orgs/ZeroWeak/members{/member}",
-      "public_members_url": "https://api.github.com/orgs/ZeroWeak/public_members{/member}",
-      "avatar_url": "https://avatars.githubusercontent.com/u/18101900?v=4",
-      "description": "eQuantum Project - Zero Weak Boson",
-      "name": "Wormhole Theory",
-      "company": null,
-      "blog": "https://eq19.com/lexer",
-      "location": "Indonesia",
-      "email": "admin@eq19.com",
-      "twitter_username": null,
-      "is_verified": false,
-      "has_organization_projects": true,
-      "has_repository_projects": true,
-      "public_repos": 28,
-      "public_gists": 0,
-      "followers": 0,
-      "following": 0,
-      "html_url": "https://github.com/ZeroWeak",
-      "created_at": "2016-03-27T15:30:20Z",
-      "updated_at": "2024-05-09T04:50:17Z",
-      "archived_at": null,
-      "type": "Organization",
-      "total_private_repos": 0,
-      "owned_private_repos": 0,
-      "private_gists": 0,
-      "disk_usage": 234920,
-      "collaborators": 0,
-      "billing_email": "admin@eq19.com",
-      "default_repository_permission": "read",
-      "members_can_create_repositories": true,
-      "two_factor_requirement_enabled": false,
-      "members_allowed_repository_creation_type": "all",
-      "members_can_create_public_repositories": true,
-      "members_can_create_private_repositories": true,
-      "members_can_create_internal_repositories": false,
-      "members_can_create_pages": true,
-      "members_can_fork_private_repositories": false,
-      "web_commit_signoff_required": false,
-      "deploy_keys_enabled_for_repositories": false,
-      "members_can_create_public_pages": true,
-      "members_can_create_private_pages": true,
-      "plan": {
-        "name": "free",
-        "space": 976562499,
-        "private_repos": 10000,
-        "filled_seats": 1,
-        "seats": 0
-      },
-      "advanced_security_enabled_for_new_repositories": false,
-      "dependabot_alerts_enabled_for_new_repositories": false,
-      "dependabot_security_updates_enabled_for_new_repositories": false,
-      "dependency_graph_enabled_for_new_repositories": false,
-      "secret_scanning_enabled_for_new_repositories": false,
-      "secret_scanning_push_protection_enabled_for_new_repositories": false,
-      "secret_scanning_push_protection_custom_link_enabled": false,
-      "secret_scanning_push_protection_custom_link": null,
-      "secret_scanning_validity_checks_enabled": false,
-      "spin": "156 green_0",
-      "key1": [
-        {
-          "name": "maps",
-          "spin": "157 yellow_1"
-        },
-        {
-          "name": "feed",
-          "spin": "158 yellow_2"
-        },
-        {
-          "name": "lexer",
-          "spin": "159 yellow_3"
-        },
-        {
-          "name": "parser",
-          "spin": "160 yellow_4"
-        },
-        {
-          "name": "syntax",
-          "spin": "161 yellow_5",
+          "spin": "148 red_4",
           "span": {
             "buy": {
               "period": {
@@ -2037,6 +1926,135 @@
               }
             }
           }
+        },
+        {
+          "name": "grammar",
+          "spin": "149 yellow_5"
+        }
+      ],
+      "key2": [
+        {
+          "name": "openoffice",
+          "spin": "150 yellow_0"
+        },
+        {
+          "name": "mtkimg",
+          "spin": "151 green_1"
+        },
+        {
+          "name": "ace",
+          "spin": "152 green_2"
+        },
+        {
+          "name": "buildozer",
+          "spin": "153 green_3"
+        },
+        {
+          "name": "firadisk",
+          "spin": "154 green_4"
+        },
+        {
+          "name": "underscore",
+          "spin": "155 green_5"
+        }
+      ]
+    },
+    {
+      "login": "ZeroWeak",
+      "id": 18101900,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE4MTAxOTAw",
+      "url": "https://api.github.com/orgs/ZeroWeak",
+      "repos_url": "https://api.github.com/orgs/ZeroWeak/repos",
+      "events_url": "https://api.github.com/orgs/ZeroWeak/events",
+      "hooks_url": "https://api.github.com/orgs/ZeroWeak/hooks",
+      "issues_url": "https://api.github.com/orgs/ZeroWeak/issues",
+      "members_url": "https://api.github.com/orgs/ZeroWeak/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/ZeroWeak/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18101900?v=4",
+      "description": "eQuantum Project - Zero Weak Boson",
+      "name": "Wormhole Theory",
+      "company": null,
+      "blog": "https://eq19.com/lexer",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 28,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/ZeroWeak",
+      "created_at": "2016-03-27T15:30:20Z",
+      "updated_at": "2024-05-09T04:50:17Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 234920,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "read",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "eQ19",
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "156 green_0",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "157 yellow_1"
+        },
+        {
+          "name": "feed",
+          "spin": "158 yellow_2"
+        },
+        {
+          "name": "lexer",
+          "spin": "159 yellow_3"
+        },
+        {
+          "name": "parser",
+          "spin": "160 yellow_4"
+        },
+        {
+          "name": "syntax",
+          "spin": "161 yellow_5"
         },
         {
           "name": "grammar",
